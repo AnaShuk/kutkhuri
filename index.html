@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1d1116">
+  <meta name="description" content="კუთხური — ქართული ენის პატარა ატლასი. აღმოაჩინე კუთხური სიტყვები, დიალექტები და ქართული ენის თანამედროვე საკითხები.">
+  <meta property="og:title" content="კუთხური — ქართული სიტყვის პატარა ატლასი">
+  <meta property="og:description" content="ერთი ენა, ათასნაირი ამბავი. აღმოაჩინე ქართული ენის მრავალფეროვნება.">
+  <meta property="og:type" content="website">
+  <title>კუთხური — ქართული სიტყვის პატარა ატლასი</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700;800&family=Noto+Serif+Georgian:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="კუთხური — მთავარ გვერდზე დაბრუნება">
+      <span class="brand-mark" aria-hidden="true"><span>ქ</span><i></i></span>
+      <span class="brand-copy"><strong>კუთხური</strong><small>ქართული სიტყვის პატარა ატლასი</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="მენიუს გახსნა" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="მთავარი ნავიგაცია">
+      <a href="#atlas">სიტყვების ატლასი</a>
+      <a href="#dialects">დიალექტები</a>
+      <a href="#today">ენა დღეს</a>
+      <a href="#games">თამაშები</a>
+      <a href="#about">პროექტის შესახებ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-inner">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> სიტყვები, რომლებიც სახლს გვაგონებს</p>
+          <h1 id="heroTitle">ერთი ენა,<br><em>ათასნაირი ამბავი.</em></h1>
+          <p class="hero-lead">მოდი, ერთად მოვიაროთ საქართველო, მოვძებნოთ კუთხური სიტყვები, მოვუსმინოთ დიალექტებს და აღმოვაჩინოთ, როგორ იცვლება ქართული ენა.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#atlas">სიტყვების აღმოჩენა <span>↗</span></a>
+            <a class="text-link" href="#games">შეამოწმე შენი ცოდნა <span>→</span></a>
+          </div>
+          <div class="hero-note"><span class="tiny-star">✳</span> პატარა მოგზაურობა დიდ ქართულ სიტყვიერ სამყაროში</div>
+        </div>
+        <aside class="hero-discovery reveal" aria-labelledby="heroDiscoveryTitle">
+          <div class="hero-discovery-head">
+            <span class="hero-discovery-label"><span aria-hidden="true">✳</span> დღის პატარა აღმოჩენა</span>
+            <span class="hero-discovery-number">№ 01</span>
+          </div>
+          <div class="hero-discovery-rule" aria-hidden="true"><span></span></div>
+          <div class="hero-discovery-body">
+            <p class="hero-discovery-region" id="heroRegion">რაჭული</p>
+            <h2 id="heroDiscoveryTitle"><span id="heroWord">ბაღვი</span></h2>
+            <p class="hero-discovery-meaning" id="heroMeaning">ბავშვი.</p>
+            <p class="hero-discovery-note">ერთი პატარა სიტყვა — მთელი კუთხის ამბავი.</p>
+          </div>
+          <div class="hero-discovery-bottom">
+            <span>ქართული სიტყვის პატარა ატლასი</span>
+            <a href="#dailyTitle">დღის სიტყვის ნახვა <span aria-hidden="true">↗</span></a>
+          </div>
+          <span class="hero-discovery-flower" aria-hidden="true">✳</span>
+        </aside>
+      </div>
+      <div class="hero-bottomline"><span>აღმოაჩინე შენი კუთხე (კუთხეები და სიტყვები ეტაპობრივად ემატება პროექტს)</span><span class="line"></span><span>01 / 05</span></div>
+    </section>
+
+    <section class="intro-strip">
+      <div class="intro-quote">„ენა მხოლოდ სიტყვები არ არის, <br><em>ეს ჩვენი საერთო მეხსიერებაა.“</em></div>
+      <div class="intro-text">თითოეულ კუთხეს თავისი ხმა, სიტყვები და ამბები აქვს. ზოგი მათგანი ყოველდღიურ საუბარში შემოგვრჩა, ზოგი კი ნელ-ნელა დავიწყებას ებრძვის. ამ პატარა ატლასში მათთვის ადგილი მოვძებნეთ.</div>
+      <div class="intro-ornament" aria-hidden="true">✳</div>
+    </section>
+
+    <section class="daily-section section-wrap" aria-labelledby="dailyTitle">
+      <div class="section-kicker">დღის პატარა აღმოჩენა <span>✳</span></div>
+      <div class="daily-card">
+        <div class="daily-index">სიტყვა<br><strong>№ 01</strong></div>
+        <div class="daily-main">
+          <p class="small-label" id="dailyRegion">რაჭული</p>
+          <h2 id="dailyWord">ბაღვი</h2>
+          <p id="dailyMeaning">ბავშვი.</p>
+          <p class="daily-example" id="dailyExample">ზოგი სიტყვა ბავშვობასავით თბილად ჟღერს.</p>
+          <a class="under-link" href="#atlas">მოძებნე ატლასში <span>↗</span></a>
+        </div>
+        <div class="daily-doodle" aria-hidden="true"><span class="sun">✳</span><span class="hill hill-one"></span><span class="hill hill-two"></span><span class="little-house">⌂</span></div>
+      </div>
+    </section>
+
+    <section class="atlas-section section-wrap" id="atlas" aria-labelledby="atlasTitle">
+      <div class="section-heading reveal">
+        <div><p class="section-kicker">01 / სიტყვების რუკა</p><h2 id="atlasTitle">კუთხური სიტყვების <em>ატლასი</em></h2></div>
+        <p>ერთი სიტყვა — ერთი პატარა ამბავი. აირჩიე რეგიონი, დაათვალიერე სიტყვები და გაიგე, რას გვიყვება ისინი.</p>
+      </div>
+      <div class="atlas-tools">
+        <p class="atlas-hint">აირჩიე კუთხე ქვემოთ ჩამოთვლილი ღილაკებიდან და აღმოაჩინე მისი სიტყვები. (კუთხეები და სიტყვები ეტაპობრივად ემატება პროექტს)</p>
+        <button class="saved-filter" id="savedFilter" aria-pressed="false">♡ შენახული <b id="savedCount">0</b></button>
+      </div>
+      <div class="region-chips" id="regionChips" aria-label="რეგიონების ფილტრი"></div>
+      <div class="words-grid" id="wordsGrid" aria-live="polite"></div>
+      <div class="atlas-foot"><span id="wordCount">12 სიტყვა</span><span>ლექსიკური ჩანაწერები წყაროებით არის მონიშნული</span></div>
+      <div class="contribute-note"><span class="note-flower"></span><p><strong>შენი კუთხის სიტყვაც დაამატე.</strong><br>შეიძლება სწორედ შენ იცოდე სიტყვა, რომელიც ჩვენს ატლასს აკლია.</p><a href="#contribute" class="under-link">მომიყევი სიტყვა <span>↗</span></a></div>
+    </section>
+
+    <section class="dialect-section" id="dialects" aria-labelledby="dialectTitle">
+      <div class="dialect-inner section-wrap">
+        <div class="dialect-illustration reveal" aria-hidden="true">
+          <div class="dialect-paper"><span class="paper-top">ქართული მეტყველების რუკა</span><div class="map-sketch"><svg viewBox="0 0 420 360" role="img" aria-label="საქართველოს სტილიზებული რუკის ილუსტრაცია"><path d="M82 90 L121 62 L162 77 L191 54 L229 72 L263 58 L287 91 L322 105 L314 139 L348 166 L326 202 L340 234 L298 256 L272 293 L235 284 L206 313 L174 288 L133 296 L119 262 L82 246 L94 210 L60 183 L77 147 L55 119 Z" fill="#d8c8a8" stroke="#8b583e" stroke-width="3" stroke-linejoin="round"/><path d="M107 109 Q162 137 180 98 T255 109 Q279 135 313 133 M88 177 Q151 178 189 153 T312 184 M120 240 Q167 208 213 234 T297 234" fill="none" stroke="#a87956" stroke-width="2" stroke-dasharray="5 7"/><g fill="#8d4638" stroke="#f5eddf" stroke-width="3"><circle cx="151" cy="108" r="8"/><circle cx="246" cy="132" r="8"/><circle cx="184" cy="204" r="8"/><circle cx="286" cy="238" r="8"/><circle cx="118" cy="218" r="8"/></g><g fill="#6b7353" font-size="13" font-weight="700"><text x="115" y="90">რაჭა</text><text x="254" y="113">კახეთი</text><text x="192" y="227">იმერეთი</text><text x="291" y="261">გურია</text><text x="65" y="238">აჭარა</text></g></svg></div><div class="map-caption">სიტყვები საზღვრებს არ ემორჩილება</div></div>
+          <span class="map-spark spark-one">✳</span><span class="map-spark spark-two">✿</span>
+        </div>
+        <div class="dialect-copy reveal">
+          <p class="section-kicker">02 / მეტყველების ხმები</p>
+          <h2 id="dialectTitle">ერთი ენა,<br><em>მრავალი ხმა.</em></h2>
+          <p>დიალექტი ენის ტერიტორიული ან სოციალური სახესხვაობაა. ის მხოლოდ განსხვავებული სიტყვები არ არის — მასში შეიძლება განსხვავდებოდეს ბგერითი სისტემა, გრამატიკული ფორმები და გამოთქმაც.</p>
+          <p>კუთხური მეტყველება შეცდომა არ არის. ის ენის ისტორიის, ადგილობრივი გამოცდილებისა და ყოველდღიური ცხოვრების ნაწილია.</p>
+          <div class="dialect-facts">
+            <div><strong>ლექსიკა</strong><span>სიტყვები და გამოთქმები, რომლებიც კონკრეტულ გარემოშია გავრცელებული.</span></div>
+            <div><strong>გამოთქმა</strong><span>ბგერებისა და სიტყვების წარმოთქმის თავისებურებები.</span></div>
+            <div><strong>გრამატიკა</strong><span>ფორმები და წინადადების აგების განსხვავებული წესები.</span></div>
+          </div>
+          <a class="text-link" href="https://www.nplg.gov.ge/" target="_blank" rel="noopener">ქართული დიალექტების შესახებ <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="today-section section-wrap" id="today" aria-labelledby="todayTitle">
+      <div class="section-heading reveal">
+        <div><p class="section-kicker">03 / ენა ყოველდღიურობაში</p><h2 id="todayTitle">ქართული <em>დღეს</em></h2></div>
+        <p>ენა ცოცხალია: მასში ახალი სიტყვები ჩნდება, ძველი მნიშვნელობები იცვლება და ყოველდღიური საუბარიც ახალ ფორმებს იძენს.</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card topic-card-large reveal">
+          <div class="topic-number">01</div><div class="topic-doodle topic-doodle-quotes">„ “</div>
+          <p class="topic-category">სიტყვების გაცვლა</p><h3>ბარბარიზმები</h3>
+          <p>როდის ვირჩევთ უცხოურ სიტყვას და როდის გვაქვს ზუსტი ქართული შესატყვისი? გავარჩიოთ ისე, რომ ენის ბუნებრივი განვითარებაც გავითვალისწინოთ.</p>
+          <button class="topic-open" data-article="barbarisms">წაიკითხე სტატია <span>↗</span></button>
+        </article>
+        <article class="topic-card reveal">
+          <div class="topic-number">02</div><div class="topic-doodle topic-doodle-letters">ა ბ გ</div>
+          <p class="topic-category">ტერმინების არჩევანი</p><h3>ორი სიტყვა — ერთი აზრი?</h3>
+          <p>ფიდბექი თუ უკუკავშირი? იუზერი თუ მომხმარებელი? გავიგოთ, როგორ შევარჩიოთ შესაფერისი ფორმა.</p>
+          <button class="topic-open" data-article="terms">წაიკითხე სტატია <span>↗</span></button>
+        </article>
+        <article class="topic-card reveal">
+          <div class="topic-number">03</div><div class="topic-doodle topic-doodle-sprout">✳</div>
+          <p class="topic-category">ახალი სიტყვები</p><h3>სიტყვები, რომლებიც იზრდება</h3>
+          <p>ახალი ცნებები ახალ სახელებს ითხოვს. როგორ ჩნდება ქართული ტერმინი და როგორ მკვიდრდება ის?</p>
+          <button class="topic-open" data-article="neologisms">წაიკითხე სტატია <span>↗</span></button>
+        </article>
+        <article class="topic-card topic-card-wide reveal">
+          <div class="topic-number">04</div><div class="topic-doodle topic-doodle-pencil">✎</div>
+          <p class="topic-category">წერა და გამოთქმა</p><h3>შევამოწმოთ, სანამ გავაზიარებთ</h3>
+          <p>მართლწერა, პუნქტუაცია და სიტყვების მნიშვნელობა — რამდენიმე პატარა ჩვევა, რომელიც ჩვენს ტექსტს უფრო გასაგებს ხდის.</p>
+          <button class="topic-open" data-article="mistakes">წაიკითხე სტატია <span>↗</span></button>
+        </article>
+      </div>
+      <div class="did-you-know"><span class="did-icon">✳</span><div><p class="small-label">იცოდი, რომ...</p><p>ქართული ენის განმარტებითი ლექსიკონი არნოლდ ჩიქობავას სახელობის ენათმეცნიერების ინსტიტუტის ციფრულ რესურსშიც არის ხელმისაწვდომი.</p></div><a href="https://ice.tsu.ge/liv/ganmartebiti.php" target="_blank" rel="noopener" aria-label="განმარტებითი ლექსიკონის გახსნა">↗</a></div>
+    </section>
+
+    <section class="games-section" id="games" aria-labelledby="gamesTitle">
+      <div class="games-inner section-wrap">
+        <div class="section-heading games-heading reveal">
+          <div><p class="section-kicker">04 / ითამაშე და ისწავლე</p><h2 id="gamesTitle">გამოსცადე შენი <em>ქართული</em></h2></div>
+          <p>რამდენად კარგად იცნობ კუთხურ სიტყვებს? შეგიძლია იპოვო ქართული შესატყვისი ან ძველი კინოს შესახებ კითხვებს უპასუხო?</p>
+        </div>
+        <div class="game-tabs" role="tablist" aria-label="თამაშის არჩევა">
+          <button class="game-tab active" data-game="regional" role="tab" aria-selected="true">კუთხური სიტყვა</button>
+          <button class="game-tab" data-game="equivalents" role="tab" aria-selected="false">იპოვე შესატყვისი</button>
+          <button class="game-tab" data-game="spelling" role="tab" aria-selected="false">შეცდომა თუ არა?</button>
+          <button class="game-tab" data-game="cinema" role="tab" aria-selected="false">ძველი კინო</button>
+        </div>
+        <div class="quiz-shell" id="quizShell">
+          <div class="quiz-topline"><span id="quizLabel">კუთხური სიტყვა</span><span id="quizProgressText">კითხვა 1 / 5</span></div>
+          <div class="quiz-progress"><span id="quizProgressBar"></span></div>
+          <div class="quiz-content" id="quizContent"></div>
+          <div class="quiz-feedback" id="quizFeedback" aria-live="polite" hidden></div>
+          <div class="quiz-controls"><span class="score-label">ქულა: <strong id="quizScore">0</strong></span><button id="quizNext" class="button button-dark" disabled>შემდეგი კითხვა <span>→</span></button></div>
+        </div>
+        <div class="cinema-note"><span class="film-reel">◉</span><p><strong>კინოს პატარა მინიშნება</strong> — საარქივო ფოტოსა და ფილმის მონაცემებს ვამოწმებთ წყაროებში. დიალოგურ ფრაზებს მხოლოდ ეროვნული არქივის ან სხვა სანდო წყაროს მიერ გადამოწმებული ფორმით ვურთავთ.</p><a href="https://archive.gov.ge/ge/kviris-dokumenti/kadri-filmidan-chrichina" target="_blank" rel="noopener">ეროვნული არქივი <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="contribute-section section-wrap" id="contribute" aria-labelledby="contributeTitle">
+      <div class="contribute-intro reveal"><p class="section-kicker">05 / საერთო სიტყვების რვეული</p><h2 id="contributeTitle">შენი კუთხის სიტყვა<br><em>ჩვენც გაგვიზიარე.</em></h2><p>შეიძლება ბებია-ბაბუისგან გახსოვდეს, მეზობლისგან გსმენია ან შენს სოფელში ყოველდღე გამოიყენებენ. მოგვიყევი, თითოეული სიტყვა მნიშვნელოვანია.</p><div class="contribute-sign">სიტყვები ინახავენ ამბებს </div></div>
+      <form class="word-form" id="wordForm">
+        <div class="form-heading"><span>სიტყვის დამატება</span></div>
+        <label>სიტყვა<input name="word" type="text" required maxlength="60" placeholder="მაგ. ბაღვი"></label>
+        <label>რეგიონი<select name="region" required><option value="">აირჩიე კუთხე</option></select></label>
+        <label>მნიშვნელობა<textarea name="meaning" rows="2" required maxlength="300" placeholder="რას ნიშნავს ეს სიტყვა?"></textarea></label>
+        <label>მაგალითი წინადადებაში<textarea name="example" rows="2" maxlength="300" placeholder="როგორ იყენებთ საუბარში? (არასავალდებულო)"></textarea></label>
+        <label>დამატებითი შენიშვნა<input name="note" type="text" maxlength="160" placeholder="ვისგან ან სად გაიგე? (არასავალდებულო)"></label>
+        <button class="button button-dark form-submit" type="submit">სიტყვის გაზიარება <span>↗</span></button>
+        <label class="website-trap" aria-hidden="true">ვებსაიტი<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+        <p class="form-status" id="formStatus" role="status">შენი სიტყვა გაიგზავნება პროექტის ელფოსტაზე. ჩანაწერი ჯერ გადამოწმდება და ავტომატურად არ გამოქვეყნდება. (ეს ფუნქციონალი ჯერ არაა დამატებული)</p>
+      </form>
+    </section>
+
+    <section class="sources-section section-wrap" aria-labelledby="sourcesTitle">
+      <div class="sources-heading"><p class="section-kicker">სანდოობა მნიშვნელოვანია</p><h2 id="sourcesTitle">სად ვეძებთ <em>პასუხებს?</em></h2><p>ლექსიკური ჩანაწერები და ენობრივი განმარტებები წყაროების მითითებით უნდა წავიკითხოთ. ეს ბმულები დაგეხმარება უფრო ღრმად მოძიებაში.</p></div>
+      <div class="source-links">
+        <a href="https://www.aura.ge/337-gramatika/5776-leqsika.html" target="_blank" rel="noopener"><span>01</span><strong>საგანმანათლებლო რესურსი</strong><small>დიალექტური ლექსიკის მაგალითები</small><b>↗</b></a>
+        <a href="https://www.nplg.gov.ge/" target="_blank" rel="noopener"><span>02</span><strong>ეროვნული ბიბლიოთეკა</strong><small>ქართული დიალექტები</small><b>↗</b></a>
+        <a href="https://georgianencyclopedia.ge/ka/form/4092" target="_blank" rel="noopener"><span>03</span><strong>ქართული ენციკლოპედია</strong><small>დიალექტოლოგიის განმარტება</small><b>↗</b></a>
+        <a href="https://ice.tsu.ge/liv/ganmartebiti.php" target="_blank" rel="noopener"><span>04</span><strong>განმარტებითი ლექსიკონი</strong><small>არნოლდ ჩიქობავას ინსტიტუტი</small><b>↗</b></a>
+        <a href="https://www.ena.ge/" target="_blank" rel="noopener"><span>05</span><strong>ენა.გე</strong><small>ელექტრონული ორთოგრაფიული ლექსიკონი</small><b>↗</b></a>
+        <a href="https://barbarisms.ge/about/" target="_blank" rel="noopener"><span>06</span><strong>ბარბარიზმების ლექსიკონი</strong><small>უცხოური სიტყვები და შესატყვისები</small><b>↗</b></a>
+        <a href="https://archive.gov.ge/ge/kviris-dokumenti/kadri-filmidan-chrichina" target="_blank" rel="noopener"><span>07</span><strong>საქართველოს ეროვნული არქივი</strong><small>ქართული კინოს საარქივო მასალა</small><b>↗</b></a>
+        <a href="https://georgian-cinema.ge/index.php/ge/2015-03-27-12-14-46/26-1968" target="_blank" rel="noopener"><span>08</span><strong>ქართული კინო</strong><small>ფილმების კატალოგი და მონაცემები</small><b>↗</b></a>
+      </div>
+      <p class="source-method">შენიშვნა: ატლასში ამ ეტაპზე წარმოდგენილი კუთხური სიტყვების მაგალითები აღებულია მითითებული საგანმანათლებლო მასალიდან. ეს მცირე ნიმუში არ წარმოადგენს სრული დიალექტური ლექსიკონის შემცვლელს.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="about">
+    <div class="footer-main section-wrap">
+      <div class="footer-brand"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><span>ქ</span><i></i></span><span class="brand-copy"><strong>კუთხური</strong><small>ქართული სიტყვის პატარა ატლასი</small></span></a><p>ერთი ენა, ათასნაირი ამბავი.<br>პატარა ციფრული სივრცე ქართული სიტყვის სიყვარულისთვის.</p></div>
+      <div class="footer-column"><strong>აღმოაჩინე</strong><a href="#atlas">კუთხური სიტყვები</a><a href="#dialects">დიალექტები</a><a href="#today">ენა დღეს</a><a href="#games">ენობრივი თამაშები</a></div>
+      <div class="footer-column"><strong>პროექტი</strong><a href="#about">ჩვენ შესახებ</a><a href="#contribute">გააზიარე სიტყვა</a><a href="#sourcesTitle">წყაროები</a></div>
+      <div class="footer-flower" aria-hidden="true">✳</div>
+    </div>
+    <div class="footer-bottom section-wrap"><span>© 2026 კუთხური — ქართული სიტყვის პატარა ატლასი</span><span>შექმნილია სიყვარულით, სიტყვების მიმართ.</span><a href="#top">თავში დაბრუნება ↑</a></div>
+  </footer>
+
+  <dialog class="article-dialog" id="articleDialog"><button class="dialog-close" id="dialogClose" aria-label="დახურვა">×</button><div id="articleBody"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
